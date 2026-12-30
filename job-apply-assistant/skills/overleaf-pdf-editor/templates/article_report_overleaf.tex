@@ -1,0 +1,70 @@
+% Overleaf-compatible Article / Technical Report Template
+% Compiles cleanly with pdfLaTeX (Overleaf default) or LuaLaTeX.
+\documentclass[{{FONT_SIZE}},{{PAPER_SIZE}}]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+\fi
+\usepackage{lmodern}
+\usepackage[margin={{MARGIN}}]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{parskip}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{{{ACCENT_RGB}}}
+\definecolor{muted}{RGB}{90,98,110}
+
+\hypersetup{
+  pdftitle={{{PDF_TITLE}}},
+  pdfauthor={{{PDF_AUTHOR}}},
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted} {{HEADER_LEFT}}}
+\fancyhead[R]{\small\color{muted} {{HEADER_RIGHT}}}
+\fancyfoot[C]{\small\color{muted} Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}
+  {\Large\bfseries\color{accent}}
+  {\thesection.}
+  {0.6em}
+  {}
+\titleformat{\subsection}
+  {\large\bfseries}
+  {\thesubsection.}
+  {0.6em}
+  {}
+
+\begin{document}
+
+% -------------------- TITLE BLOCK --------------------
+\begin{flushleft}
+  {\LARGE\bfseries\color{accent} {{TITLE}}} \\[6pt]
+  {{SUBTITLE_BLOCK}}
+  {\normalsize\textbf{{{AUTHOR}}} \quad\textbar{}\quad \color{muted} {{DATE}}}
+\end{flushleft}
+\vspace{2pt}
+{\color{accent}\hrule height 1.2pt}
+\vspace{10pt}
+
+{{ABSTRACT_BLOCK}}
+{{TOC_BLOCK}}
+{{SECTIONS_BLOCK}}
+
+\end{document}

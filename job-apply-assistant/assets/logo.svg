@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Job Apply Assistant">
+  <!-- Outer rounded square with ~10% transparent padding (legible on both Light & Dark themes) -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="#1D4ED8"/>
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="none" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="4"/>
+
+  <!-- Briefcase handle (solid path shape for universal SVG rendering) -->
+  <path d="M108 64 H148 C158 64 166 72 166 82 V96 H152 V82 C152 79.8 150.2 78 148 78 H108 C105.8 78 104 79.8 104 82 V96 H90 V82 C90 72 98 64 108 64 Z" fill="#FFFFFF"/>
+
+  <!-- Briefcase body -->
+  <rect x="60" y="92" width="136" height="92" rx="16" fill="#FFFFFF"/>
+  <!-- Briefcase flap divider -->
+  <path d="M60 124 H196 V132 H60 Z" fill="#DBEAFE"/>
+  <!-- Center clasp -->
+  <rect x="115" y="117" width="26" height="20" rx="5" fill="#1D4ED8"/>
+  <rect x="122" y="124" width="12" height="6" rx="2" fill="#FFFFFF"/>
+
+  <!-- Verified emerald badge (bottom-right) -->
+  <circle cx="184" cy="178" r="34" fill="#FFFFFF"/>
+  <circle cx="184" cy="178" r="28" fill="#10B981"/>
+  <!-- Crisp checkmark polygon -->
+  <path d="M170.5 178.5 L176 173 L181.5 178.5 L194.5 165.5 L200 171 L181.5 189.5 Z" fill="#FFFFFF"/>
+</svg>

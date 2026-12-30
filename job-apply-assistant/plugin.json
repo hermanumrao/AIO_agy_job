@@ -1,0 +1,38 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "job-apply-assistant",
+  "displayName": "Job Apply Assistant",
+  "version": "2.2.0",
+  "description": "End-to-end job search, per-job Overleaf resume/cover-letter packs, Zero-Credential portal login handoff, cold-email outreach, and guided ATS applications.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Set up my job profile, scan 13 public ATS boards without opening tabs, and triage top matches",
+    "Build a per-job customized resume, cover letter, and work-sample brief pack with ATS and grounding checks",
+    "Handle portal account login handoff, prepare grounded cold emails in Gmail Compose, or review funnel stats"
+  ],
+  "author": {
+    "name": "Herman Singh Umrao",
+    "email": "umraoherman@gmail.com",
+    "url": "https://hermanumrao.github.io/"
+  },
+  "homepage": "https://hermanumrao.github.io/",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "job-search",
+    "applications",
+    "ats",
+    "resume",
+    "cover-letter",
+    "latex",
+    "overleaf",
+    "pdf",
+    "playwright",
+    "career",
+    "interview-prep",
+    "salary-negotiation",
+    "application-tracker",
+    "outreach",
+    "cold-email"
+  ]
+}

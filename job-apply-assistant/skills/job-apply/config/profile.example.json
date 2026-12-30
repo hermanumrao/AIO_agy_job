@@ -1,0 +1,97 @@
+{
+  "first_name": "",
+  "middle_name": "",
+  "last_name": "",
+  "email": "",
+  "phone_country": "India",
+  "phone_dial_code": "+91",
+  "phone_number": "",
+  "phone_e164": "",
+  "phone_display": "",
+  "location": "Bengaluru, Karnataka, India",
+  "resume_source": "",
+  "resume_path": "~/.local/share/job-apply-assistant/resume.pdf",
+  "chrome_profile_dir": "~/.local/share/job-apply-assistant/chrome-profile",
+  "links": {
+    "portfolio": "",
+    "github": "",
+    "linkedin": "",
+    "other": ""
+  },
+  "education": [
+    {
+      "school": "",
+      "degree": "",
+      "field_of_study": "",
+      "start_month": "",
+      "start_year": "",
+      "end_month": "",
+      "end_year": "",
+      "is_current": false
+    }
+  ],
+  "references": [],
+  "current_company": "",
+  "current_title": "",
+  "current_status": "",
+  "keep_current_work_confidential": true,
+  "confidential_blocklist": [],
+  "experience_bracket": "0-2 years",
+  "years_excluding_internships": null,
+  "current_ctc": "",
+  "expected_ctc": "",
+  "notice_period": "",
+  "current_work_mode": "Work from Office",
+  "preferred_work_mode": "On-site",
+  "headline": "",
+  "career_goal": "",
+  "work_authorization": {
+    "authorized_countries": ["India"],
+    "requires_sponsorship": false,
+    "notes": ""
+  },
+  "languages": [
+    {"language": "English", "proficiency": "Fluent"}
+  ],
+  "preferred_source_label": "Other",
+  "preferred_source_detail": "Online job board search",
+  "preferences": {
+    "target_roles": [],
+    "keywords": [],
+    "locations": [],
+    "remote_ok": false,
+    "prioritize_local_onsite": true,
+    "international_ok": false,
+    "foreign_paid_internships_ok": false,
+    "employment_types": ["Full time"],
+    "exclude_title_terms": ["Senior", "Staff", "Principal", "Lead", "Manager", "Director", "Intern"],
+    "min_fit_score": 65,
+    "max_posting_age_days": 30,
+    "batch_size": 5,
+    "max_roles_per_company": 1,
+    "max_company_apps_per_30d": 2,
+    "max_open_tabs": 3,
+    "per_job_customized_pack": true,
+    "generate_tailored_cover_letter": true,
+    "generate_project_brief_when_helpful": true,
+    "submission_mode": "review"
+  },
+  "outreach": {
+    "sender_email": "",
+    "delivery_mode": "gmail_compose_review",
+    "daily_send_cap": 5,
+    "cooldown_days": 14,
+    "attach_tailored_resume": true,
+    "allow_unverified_emails": false
+  },
+  "writing_rules": {
+    "ban_em_dashes": true,
+    "ban_ai_cliches": true,
+    "cover_letter_max_words": 300,
+    "cold_email_max_words": 120,
+    "paper_size": "letterpaper"
+  },
+  "watchlist": [],
+  "excluded_companies": [],
+  "default_answers": {}
+}

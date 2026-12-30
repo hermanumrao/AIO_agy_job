@@ -1,0 +1,101 @@
+% Overleaf-compatible ATS-Friendly Resume Template
+% Compiles cleanly with pdfLaTeX (Overleaf default) or LuaLaTeX.
+\documentclass[{{FONT_SIZE}},{{PAPER_SIZE}}]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\usepackage{lmodern}
+\usepackage[margin={{MARGIN}}]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{parskip}
+\usepackage{microtype}
+\ifPDFTeX
+  \DisableLigatures[f]{encoding = *, family = *}
+\fi
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{{{ACCENT_RGB}}}
+
+\hypersetup{
+  pdftitle={{{PDF_TITLE}}},
+  pdfauthor={{{PDF_AUTHOR}}},
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent
+}
+
+\pagestyle{empty}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\widowpenalty=10000
+\clubpenalty=10000
+
+% Section heading style
+\titleformat{\section}
+  {\large\bfseries\color{accent}}
+  {}
+  {0em}
+  {}
+  [\vspace{1.5pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+% Helper macros for clean Overleaf manual editing and automated rendering
+\newcommand{\resitem}[1]{\item \small #1}
+
+\newcommand{\ressubheading}[4]{%
+  \vspace{2pt}
+  \noindent\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}X r @{}}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabularx}
+  \vspace{-3pt}
+}
+
+\newcommand{\resproject}[3]{%
+  \vspace{2pt}
+  \noindent\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}X r @{}}
+    \textbf{#1} \textbar{} \textit{\small #2} & \small #3 \\
+  \end{tabularx}
+  \vspace{-3pt}
+}
+
+\newcommand{\resedu}[4]{%
+  \vspace{2pt}
+  \noindent\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}X r @{}}
+    \textbf{#1} & \small #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabularx}
+  \vspace{-2pt}
+}
+
+\begin{document}
+
+% -------------------- HEADER --------------------
+\begin{center}
+  {\LARGE\bfseries {{FULL_NAME}}} \\[3pt]
+  {{HEADLINE_BLOCK}}
+  {\small {{CONTACT_LINE}}}
+\end{center}
+\vspace{-4pt}
+
+% -------------------- SECTIONS --------------------
+{{SUMMARY_BLOCK}}
+{{EXPERIENCE_BLOCK}}
+{{PROJECTS_BLOCK}}
+{{EDUCATION_BLOCK}}
+{{SKILLS_BLOCK}}
+{{EXTRA_SECTIONS_BLOCK}}
+
+\end{document}

@@ -1,0 +1,64 @@
+% Overleaf-compatible Professional References Sheet Template
+% Populate strictly with user-confirmed reference contacts; never fabricate.
+% Compiles cleanly with pdfLaTeX (Overleaf default) or LuaLaTeX.
+\documentclass[{{FONT_SIZE}},{{PAPER_SIZE}}]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\usepackage{lmodern}
+\usepackage[margin={{MARGIN}}]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{microtype}
+\ifPDFTeX
+  \DisableLigatures[f]{encoding = *, family = *}
+\fi
+\usepackage[bookmarks=false,hidelinks]{hyperref}
+
+\definecolor{accent}{RGB}{{{ACCENT_RGB}}}
+
+\hypersetup{
+  pdftitle={{{PDF_TITLE}}},
+  pdfauthor={{{PDF_AUTHOR}}},
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent
+}
+
+\pagestyle{empty}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\widowpenalty=10000
+\clubpenalty=10000
+
+\titleformat{\section}
+  {\large\bfseries\scshape\color{accent}}
+  {}
+  {0em}
+  {}
+  [\vspace{1pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+
+\begin{document}
+
+% -------------------- HEADER --------------------
+\begin{center}
+  {\LARGE\bfseries {{FULL_NAME}}} \\[3pt]
+  {\normalsize\itshape Professional References{{ROLE_SUFFIX}}} \\[3pt]
+  {\small {{CONTACT_LINE}}}
+\end{center}
+\vspace{4pt}
+
+\section*{References}
+{{REFERENCES_BLOCK}}
+
+\end{document}
