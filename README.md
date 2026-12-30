@@ -10,7 +10,7 @@ A complete, safe, deterministic-first **Google Antigravity** plugin covering the
 
 You do **not** need to run manual commands or edit config files.
 
-1. Download/open this `share` folder in **Google Antigravity** (App or CLI).
+1. Download/open this `AI)_agy_job` folder in **Google Antigravity** (App or CLI).
 2. Send this single prompt to Antigravity:
 
 ```text
